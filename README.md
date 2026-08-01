@@ -2,7 +2,6 @@
 
 Jupyter notebook pipeline for **MoWalCT** (*Motion and Walking Corsi Test*): estimate body pose from trial videos with **RTMPose-x**, extract the foot/ankle walking path on the Walking Corsi board, clean outliers, apply Kalman smoothing and perspective correction, and export publication-ready trajectory plots and metre-scale CSV coordinates.
 
-**Author:** Mobina Zibandehpoor
 
 ## Features
 
